@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Carleton University</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<!--The integrated VSCode AI helped set up the sidebar and header; I changed the styles and colours etc.-->
+<!--It also did all the JavaScript and CSS necessary for the sidebar animations and interactions. -->
+
+<body>
+
+    <header class="header">
+        <h1>Explore Carleton university</h1>
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="sidebar"
+            aria-expanded="false">
+            <span class="menu-toggle-icon" aria-hidden="true"></span>
+        </button>
+    </header>
+
+    <div class="layout">
+
+        <aside class="sidebar" id="sidebar">
+
+            <nav>
+                <a href="index.html">Home</a>
+
+                <details class="sidebar-group">
+                    <summary>On-campus fun</summary>
+                    <div class="sidebar-group-links">
+                        <a href="Campus/music.html">Music and Art</a>
+                        <a href="Campus/sports.html">Sports</a>
+                        <a href="Campus/social.html">Social events</a>
+                    </div>
+                </details>
+
+                <details class="sidebar-group">
+                    <summary>Around campus</summary>
+                    <div class="sidebar-group-links">
+                        <a href="around/parks.html">Parks and green space</a>
+                        <a href="around/sightseeing.html">Sightseeing</a>
+                    </div>
+                </details>
+
+                <details class="sidebar-group">
+                    <summary>Campus info</summary>
+                    <div class="sidebar-group-links">
+                        <a href="Info/AllClubInfo.html">Club directory</a>
+                        <a href="Info/AllClubInfo.html">How to start a club</a>
+                        <a href="Info/CampusMap.html">Campus map</a>
+                    </div>
+                </details>
+
+
+
+            </nav>
+
+        </aside>
+
+        <!--I coded the HTML content for this layout and the VSCode AI helped me with the CSS styling to make sure I got the gridspace right.-->
+        <!--I pretty much use the layout below for most of my pages. If I don't, I code it myself.-->
+        <main class="main-content">
+
+            <section class="events" id="events">
+
+                <h2>This weekend</h2>
+
+                <div class="event-list">
+
+                    <article class="event">
+                        <a
+                            href="https://events.carleton.ca/event/the-school-of-industrial-design-invites-you-to-join-them-for-display26/">The
+                            School of Industrial Design invites you to join them for DisPLAY26</a>
+                        <p>(Free)</p>
+                    </article>
+
+                    <article class="event">
+                        <a href="https://cuag.ca/event/fibre-friends-2/">Fibre and Friends (December 13th)</a>
+                        <p>(Free)</p>
+                    </article>
+
+                    <article class="event">
+                        <a href="https://events.carleton.ca/event/coffee-hour-on-dec-14th/">Coffee Hour on Dec 14th</a>
+                        <p>(Free)</p>
+
+
+                </div>
+
+            </section>
+
+            <section class="map-section" id="maps">
+
+                <div class="map-card">
+
+                    <h2>Here's what's around!</h2>
+                    <iframe
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=-75.709%2C45.374%2C-75.676%2C45.395&layer=mapnik&marker=45.3876%2C-75.696"
+                        title="OpenStreetMap centered on Carleton University" allowfullscreen loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
